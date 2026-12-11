@@ -1,5 +1,15 @@
 # @webdevbynight/test-publish-monolith-yarn-release-change
 
+## 0.0.4
+
+### Patch changes
+
+- public repo mention (#8) ([`dba3931`](https://github.com/webdevbynight/test-publish-monolith-yarn-release-change/commit/dba3931e70ce86ce2693d5f66edc78cdefe377cd))
+
+---
+
+**Full changelog:** [`v0.0.3...v0.0.4`](https://github.com/webdevbynight/test-publish-monolith-yarn-release-change/compare/v0.0.3...v0.0.4)
+
 ## 0.0.3
 
 ### Patch changes
